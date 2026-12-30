@@ -1,7 +1,7 @@
 server:
   port: ${SERVER_PORT:8080}
 cors:
-  originPatterns: http://localhost:8080,http://localhost:3000,https://www.google.com
+  originPatterns: ${CORS_ORIGIN_PATTERNS:http://localhost:8080,http://localhost:3000,https://www.google.com}
 file:
   upload-dir: ${UPLOAD_DIR:../upload-dir}
 security:
@@ -13,6 +13,10 @@ email:
   subject: "Default Subject"
   message: "Default Message"
 spring:
+  config:
+    import:
+      - optional:file:.env[.properties]
+      - optional:file:../.env[.properties]
   application:
     name: spring-boot
   datasource:
