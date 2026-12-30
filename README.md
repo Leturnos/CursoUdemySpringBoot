@@ -65,7 +65,7 @@ Repositório dos estudos do curso **Spring Boot 2026 REST API's do 0 à AWS e GC
    - **Swagger UI**: `http://localhost:8080/swagger-ui/index.html`
    - **OpenAPI Spec**: `http://localhost:8080/v3/api-docs`
    - **Portainer**: `http://localhost:9000` *(gerenciamento de containers ao subir via Docker Compose)*
-   - **Postman**: importe os arquivos em `collections/` (`SpringBoot_Course.postman_collection.json` e `Dev_Environment.postman_environment.json`) ou importe diretamente via URL do `/v3/api-docs`.
+   - **Postman**: importe os arquivos em `collections/` (`SpringBoot_Course.postman_collection.json`, `Dev_Environment.postman_environment.json` e `AWS_Environment.postman_environment.json`) ou importe diretamente via URL do `/v3/api-docs`.
 
 ---
 
@@ -98,7 +98,7 @@ Mais detalhes específicos da API (endpoints, content negotiation, variáveis de
 - **Arquivos, Planilhas e Relatórios**: Multipart Upload/Download, Apache Commons CSV, Apache POI (`.xlsx`), JasperReports (`.pdf`), ZXing (QR Code)
 - **Documentação**: SpringDoc OpenAPI (`swagger-ui`)
 - **Qualidade e Testes**: JUnit 5, Mockito, Testcontainers (`mysql`), REST Assured
-- **Containers e CI/CD**: Docker, Docker Compose, Portainer, GitHub Actions
+- **Containers, Cloud e CI/CD**: Docker, Docker Compose, Portainer, AWS (ECS Fargate, ECR, RDS, S3), GitHub Actions
 
 ---
 
@@ -132,6 +132,7 @@ Para manter o repositório limpo sem perder nenhum estágio intermediário do cu
 | `study/sec-25` | Spring Security and JWT authentication |
 | `study/sec-26` | Authenticated integration tests with JWT |
 | `study/sec-28` | Dockerizing the API with Docker Compose, Portainer and GitHub Actions |
+| `study/sec-29` | Deploying the API to AWS with RDS, S3, ECR and ECS |
 | `archive/pre-refactor-2026-11` | Snapshot completo anterior à consolidação do monorepo |
 
 Para consultar uma seção antiga sem alterar a branch atual:

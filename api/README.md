@@ -63,6 +63,7 @@ Todas as configurações possuem valores default para desenvolvimento local em `
 | Variável | Default | Descrição |
 | :--- | :--- | :--- |
 | `SERVER_PORT` | `8080` | Porta HTTP da aplicação |
+| `CORS_ORIGIN_PATTERNS` | `http://localhost:8080,http://localhost:3000,https://www.google.com` | Origens permitidas no CORS (separadas por vírgula) |
 | `DB_HOST` | `localhost` | Host do MySQL |
 | `DB_PORT` | `3308` | Porta mapeada pelo `docker-compose.yml` da raiz |
 | `DB_NAME` | `spring_boot` | Nome do schema |
