@@ -102,6 +102,29 @@ Mais detalhes específicos da API (endpoints, content negotiation, variáveis de
 
 ---
 
+## CI/CD (GitHub Actions)
+
+O workflow em [.github/workflows/continuous-deployment.yml](.github/workflows/continuous-deployment.yml) executa o build/testes do módulo `api/`, constrói a imagem Docker e realiza a publicação no Docker Hub e deploy contínuo na AWS (ECR + ECS) a cada `push` na branch `main`.
+
+### Repository Secrets necessários
+
+Cadastre os secrets abaixo em **Settings → Secrets and variables → Actions** no GitHub:
+
+| Secret | Escopo | Descrição |
+| :--- | :--- | :--- |
+| `DOCKER_USERNAME` | Docker Hub | Usuário do Docker Hub |
+| `DOCKER_ACCESS_TOKEN` | Docker Hub | Personal Access Token do Docker Hub |
+| `AWS_ACCESS_KEY_ID` | AWS | Access Key ID do usuário IAM usado no CI/CD |
+| `AWS_SECRET_ACCESS_KEY` | AWS | Secret Access Key correspondente |
+| `AWS_DEFAULT_REGION` | AWS | Região AWS (ex.: `us-east-1`) |
+| `IMAGE_REPO_URL` | AWS ECR | URI completa do repositório no Amazon ECR |
+| `CLUSTER_NAME` | AWS ECS | Nome do cluster ECS |
+| `SERVICE_NAME` | AWS ECS | Nome do service ECS |
+| `TASK_DEFINITION_NAME` | AWS ECS | Família da Task Definition no ECS |
+| `CONTAINER_NAME` | AWS ECS | Nome do container na Task Definition |
+
+---
+
 ## Histórico das Seções (Git Tags)
 
 Para manter o repositório limpo sem perder nenhum estágio intermediário do curso, cada seção foi marcada com uma **Git tag** imutável:
